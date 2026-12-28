@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apps</title>
+    <link rel="stylesheet" href="reset.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header class="header">
+        <div class="header-container">
+
+            <div class="header-text">
+                <div class="logo animate__animated animate__zoomIn">
+                    <img src="/img/logo.png" alt="Логотип">
+                </div>
+
+                <h1 class="animate__animated animate__bounceInDown">Мы Вам поможем, даже если Вы этого не хотите!</h1>
+                <p>Наша компания сама создаст для Вас дизайн, нарисует картинки и напишет код. Вам останется только оплатить счета! 😉</p>
+
+                <button type="button" class="baton">Готов заказать...</button>
+            </div>
+
+            <div class="header-photo">
+                <img src="/img/header-img.png" alt="Изображение">
+            </div>
+
+        </div>
+    </header>
+
+    <section class="features">
+        <div class="container">
+            <div class="section-title">
+                <h2>Что Вам необходимо?</h2>
+                <img src="/img/f6.png" alt="Иконка письма" class="title-icon">
+            </div>
+
+            <div class="grid">
+                <div class="grid-card">
+                    <img src="/img/f3.png" alt="Иконка 1">
+                    <h3>Что-то важное!</h3>
+                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit.</p>
+                </div>
+                <div class="grid-card">
+                    <img src="/img/f4.png" alt="Иконка 2">
+                    <h3>А может быть это?</h3>
+                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit.</p>
+                </div>
+                <div class="grid-card">
+                    <img src="/img/f5.png" alt="Иконка 3">
+                    <h3>Возможно, и это тоже!!!</h3>
+                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="contact-form">
+        <div class="container">
+            <h2 class="h2-text">
+                <span class="animation-text">Форма заказа обратного звонка</span>
+            </h2>
+            <form action="#" class="form" method="post">
+                <input 
+                    type="text" 
+                    name="name" 
+                    placeholder="Ваше имя (не 'admin123')" 
+                    minlength="2" 
+                    maxlength="30" 
+                    pattern="^[А-Яа-яЁёA-Za-z\s\-]+$" 
+                    title="Имя должно содержать от 2 до 30 букв (допускаются пробелы и дефис)" 
+                    required
+                >
+                <input 
+                    type="email" 
+                    name="email" 
+                    placeholder="E-mail (рабочий, не info@mail.ru)" 
+                    minlength="5" 
+                    maxlength="50" 
+                    pattern="^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$" 
+                    title="Введите корректный адрес электронной почты, например: name@domen.ru" 
+                    required
+                >
+                <input 
+                    type="tel" 
+                    name="phone" 
+                    placeholder="Телефон (мы не спамим, честно!)" 
+                    minlength="12" 
+                    maxlength="12" 
+                    pattern="\+7[0-9]{10}" 
+                    title="Введите номер в формате +7 и 10 цифр без пробелов, например: +79991234567" 
+                    required
+                >
+                <textarea 
+                    name="message" 
+                    placeholder="Расскажите о вашей IT-боли: Excel, бумажки, хаос?" 
+                    minlength="10" 
+                    maxlength="300" 
+                    rows="4" 
+                    required
+                ></textarea>
+                <button type="submit" class="baton-form">Спасите мой бизнес!</button>
+            </form>
+        </div>
+    </section>
+
+
+
+    <section class="digest-block">
+    <div class="container">
+        <h2 class="h2-text">Не любите звонки? Читайте наш IT-дайджест</h2>
+        <p>Раз в неделю шлём кейсы по наведению порядка в бизнесе.</p>
+
+        <form action="#" class="form" id="digestForm" method="post" novalidate>
+            <input type="text" id="digestEmail" placeholder="Ваш E-mail для рассылки">
+            <span class="error" id="emailError"></span>
+
+            <input type="text" id="companySite" placeholder="Сайт вашей компании (https://site.ru)">
+            <span class="error" id="siteError"></span>
+
+            <div class="radio-group">
+                <label><input type="radio" name="freq" value="Раз в неделю"> Раз в неделю</label>
+                <label><input type="radio" name="freq" value="Раз в месяц"> Раз в месяц</label>
+            </div>
+            <span class="error" id="freqError"></span>
+
+            <label class="checkbox-label">
+                <input type="checkbox" id="digestAgree">
+                Согласен получать полезные материалы
+            </label>
+            <span class="error" id="agreeError"></span>
+
+            <button type="submit" class="baton-form">Подписаться на дайджест</button>
+
+            <div id="result" class="result-box"></div>
+        </form>
+    </div>
+</section>
+
+
+
+    <footer class="footer">
+        <div class="container footer-container">
+            <p>© Все на этом сайте защищено</p>
+            <p>БагФикс.ру - Чиним то, что другие сломали (и то, что сломали сами)</p>
+        </div>
+    </footer>
+</body>
+</html>
